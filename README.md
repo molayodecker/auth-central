@@ -139,3 +139,4 @@ All configuration via environment variables — see `.env.example`. Logs go to s
 ## Future: OIDC
 
 Structured for future OpenID Connect (external IdPs, authorization code flow, JWKS). Full OIDC/OAuth social login is **not** implemented yet.
+# auth-central
